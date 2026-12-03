@@ -2,6 +2,8 @@
 
 A complete, explained walkthrough of deploying a small web application to a real server: **Vite + React** frontend, **TypeScript + Fastify** backend, **Postgres**, containers, **GHCR**, **Caddy** with automatic HTTPS, and a **GitHub Actions** pipeline that deploys on every `git push`.
 
+> **The live site was retired on 2026-12-04.** The `deploy` job is switched off; the workflow still builds and pushes images.
+
 The app is a todo list. That is deliberate: it is small enough to understand completely, and it still has a frontend, an API and a database. **The deployment is the point.**
 
 ```

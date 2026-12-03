@@ -62,9 +62,9 @@ jobs:
   # ------------------------------------------------------------------
   deploy:
     needs: build
-    # Until you set the DEPLOY_HOST variable, the pipeline stops after the
-    # build, so you can add the server later.
-    if: vars.DEPLOY_HOST != ''
+    # Switched off: the live deployment was retired on 2026-12-04. To deploy
+    # again, restore `if: vars.DEPLOY_HOST != ''`.
+    if: false
     runs-on: ubuntu-latest
     permissions:
       contents: read
